@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three-panel LED truck ad: two spec concepts</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --bg:#05060a; --ink:#f4fbff; --dim:#8b97a8; --line:#1b2130; --a:#38f0ff; --b:#c8ff2e; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--bg); color:var(--ink); font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  .wrap { max-width:1240px; margin:0 auto; padding:48px 28px 80px; }
+  .tag { display:inline-block; font:600 12px/1 ui-monospace,monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--dim); border:1px solid var(--line); border-radius:99px; padding:7px 12px; }
+  h1 { font-size:clamp(30px,4.4vw,54px); line-height:1.05; letter-spacing:-.02em; margin:18px 0 14px; font-weight:800; }
+  .lede { color:var(--dim); max-width:780px; font-size:18px; }
+  nav { margin-top:22px; display:flex; gap:12px; flex-wrap:wrap; }
+  nav a { color:var(--ink); text-decoration:none; border:1px solid var(--line); border-radius:8px; padding:10px 14px; font-weight:600; }
+  nav a span { color:var(--dim); font-weight:400; }
+  section { margin-top:72px; padding-top:28px; border-top:1px solid var(--line); }
+  .kicker { font:600 13px/1 ui-monospace,monospace; letter-spacing:.1em; text-transform:uppercase; }
+  #a .kicker { color:var(--a); } #b .kicker { color:var(--b); }
+  h2 { font-size:clamp(24px,3vw,36px); margin:10px 0 8px; letter-spacing:-.01em; }
+  .story { color:var(--dim); max-width:820px; }
+  video { width:100%; display:block; background:#000; border-radius:10px; }
+  .hero { margin:26px 0 10px; }
+  .cap { color:var(--dim); font:13px/1.5 ui-monospace,monospace; margin-top:8px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:22px; }
+  h3 { font-size:17px; margin:34px 0 12px; }
+  .panels { display:grid; grid-template-columns:1fr 280px; gap:22px; align-items:start; }
+  .panels .sides { display:grid; gap:18px; }
+  .notes { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:40px; }
+  .note { border-top:1px solid var(--line); padding-top:14px; }
+  .note b { display:block; margin-bottom:6px; }
+  .note p { color:var(--dim); font-size:15px; }
+  table { border-collapse:collapse; width:100%; font:14px/1.5 ui-monospace,monospace; color:var(--dim); margin-top:10px; }
+  td { border-top:1px solid var(--line); padding:10px 8px 10px 0; vertical-align:top; }
+  td:first-child { color:var(--ink); width:200px; }
+  footer { margin-top:64px; color:var(--dim); font-size:14px; border-top:1px solid var(--line); padding-top:18px; }
+  footer a { color:var(--ink); }
+  @media (max-width:820px){ .grid,.panels,.notes{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="tag">Spec work · fictional brands · mockup photos</span>
+  <h1>Three-panel LED truck ad: two concepts</h1>
+  <p class="lede">Two directions for one brief: a short looping ad people can read at a glance as the truck passes, cut to the driver side, passenger side and rear. Each is a 15-second seamless loop with all three panels in sync. QUILLFIELD and KILNSET are invented brands; the truck photos are mockup plates.</p>
+  <nav><a href="#a">A · QUILLFIELD <span>signal from noise</span></a><a href="#b">B · KILNSET <span>stress test</span></a></nav>
+
+  <section id="a">
+    <div class="kicker">Concept A</div>
+    <h2>QUILLFIELD: signal from noise</h2>
+    <p class="story">NOISY DATA. NOISY MODELS. A scan sweeps toward the rear of the truck and cleans the words as it passes: CLEAN DATA WINS. The clean lanes then pour into the logo.</p>
+    <div class="hero"><video src="media/q_rear_mockup.mp4" poster="media/q_rear_mockup.jpg" autoplay muted loop playsinline></video>
+      <p class="cap">Rear three-quarter at a red light: side and rear panels in sync, QR for the car behind.</p></div>
+    <div class="grid">
+      <div><video src="media/q_passenger_mockup.mp4" poster="media/q_passenger_mockup.jpg" autoplay muted loop playsinline></video><p class="cap">Passenger side, passing.</p></div>
+      <div><video src="media/q_driver_mockup.mp4" poster="media/q_driver_mockup.jpg" autoplay muted loop playsinline></video><p class="cap">Driver side, passing.</p></div>
+    </div>
+    <h3>Playback files</h3>
+    <div class="panels">
+      <div class="sides">
+        <div><video src="media/q_driver.mp4" autoplay muted loop playsinline></video><p class="cap">Driver side · 1920 × 768</p></div>
+        <div><video src="media/q_passenger.mp4" autoplay muted loop playsinline></video><p class="cap">Passenger side · 1920 × 768</p></div>
+      </div>
+      <div><video src="media/q_rear.mp4" autoplay muted loop playsinline></video><p class="cap">Rear · 768 × 960</p></div>
+    </div>
+  </section>
+
+  <section id="b">
+    <div class="kicker">Concept B</div>
+    <h2>KILNSET: stress test</h2>
+    <p class="story">A specimen breaks under bad data, gets put under test, and comes out as a solid crystal. BAD DATA FAILS. TEST EVERY EDGE. SHIP WITH PROOF.</p>
+    <div class="hero"><video src="media/k_rear_mockup.mp4" poster="media/k_rear_mockup.jpg" autoplay muted loop playsinline></video>
+      <p class="cap">Rear three-quarter at a red light.</p></div>
+    <div class="grid">
+      <div><video src="media/k_passenger_mockup.mp4" poster="media/k_passenger_mockup.jpg" autoplay muted loop playsinline></video><p class="cap">Passenger side, passing.</p></div>
+      <div><video src="media/k_driver_mockup.mp4" poster="media/k_driver_mockup.jpg" autoplay muted loop playsinline></video><p class="cap">Driver side, passing.</p></div>
+    </div>
+    <h3>Playback files</h3>
+    <div class="panels">
+      <div class="sides">
+        <div><video src="media/k_driver.mp4" autoplay muted loop playsinline></video><p class="cap">Driver side · 1920 × 768</p></div>
+        <div><video src="media/k_passenger.mp4" autoplay muted loop playsinline></video><p class="cap">Passenger side · 1920 × 768</p></div>
+      </div>
+      <div><video src="media/k_rear.mp4" autoplay muted loop playsinline></video><p class="cap">Rear · 768 × 960</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Built for a moving truck</h2>
+    <div class="notes">
+      <div class="note"><b>One glance per beat</b><p>Two or three words at a time, heavy type filling the panel height, on black. On an LED, black is off, so the type carries. Checked at a coarse 640 × 256 panel resolution.</p></div>
+      <div class="note"><b>Front to back</b><p>On each side the headline sits at the cab end and the motion flows to the rear. The passenger side is mirrored in layout, so its text still reads left to right.</p></div>
+      <div class="note"><b>Three panels, one loop</b><p>All panels run the same 15-second loop in sync. The rear adds a QR code for the traffic stopped behind the truck.</p></div>
+    </div>
+    <table>
+      <tr><td>Length</td><td>15 s seamless loop</td></tr>
+      <tr><td>Frame rate</td><td>60 fps master, 30 fps copy for players that need it</td></tr>
+      <tr><td>Files</td><td>MP4 H.264, yuv420p, silent, one file per panel (the clips on this page are web previews)</td></tr>
+      <tr><td>Panel sizes</td><td>Placeholders here; real files are exported to the truck operator's spec sheet</td></tr>
+    </table>
+  </section>
+
+  <footer>Spec work by Siva · <a href="https://ksiva.github.io/portfolio">ksiva.github.io/portfolio</a> · Not client work. QUILLFIELD, KILNSET and their .example addresses are fictional.</footer>
+</div>
+</body>
+</html>
